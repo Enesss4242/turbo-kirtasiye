@@ -1,0 +1,8 @@
+{
+  "name": "turbo-kirtasiye",
+  "version": "4.7.0",
+  "private": true,
+  "description": "Kirtasiye stok, satis ve personel yonetimi - Node.js + SQLite",
+  "engines": {"node": ">=24"},
+  "scripts": {"start": "node server.js", "test": "node test.cjs && node test-2d.cjs"}
+}
